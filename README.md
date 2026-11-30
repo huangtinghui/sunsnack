@@ -4,8 +4,9 @@ A proactive daylight nudge for Chinese students in their first UK winter: when y
 
 - University of Birmingham, HCI Design Challenge "Sensing for Benefit", 2026. Student project.
 - This repository holds only the built web app (a static PWA), served by GitHub Pages. No server, no accounts, no tracking; settings stay in your browser. The only network request is the Open-Meteo weather forecast for the campus point.
+- Location is off by default. If a student switches it on, the browser position is read once when the app or a suggestion opens, used on the phone to find nearby shops, and never stored or sent. Shop, stop and footpath data from OpenStreetMap is bundled in the app.
 - The demo mode uses simulated time and weather. Quotes in the evidence view are anonymised (R01–R08) and translated.
-- Data: Open-Meteo (CC BY 4.0), NOAA solar equations, OpenStreetMap contributors (ODbL).
+- Data: Open-Meteo (CC BY 4.0), NOAA solar equations, OpenStreetMap contributors (ODbL). Build: prototype v2.6 (30 Nov 2026).
 - The prototype code was written with Claude (GenAI) from the team's research and rules, and reviewed by the team.
 
 Open on a phone: Safari → Share → Add to Home Screen.

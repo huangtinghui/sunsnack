@@ -1,0 +1,1 @@
+import{m as e,p as t}from"./index-CzmSXybg.js";import{Explore as n}from"./Explore-C8Dr3oE-.js";import{c as r}from"./motion-C0MtFt_w.js";var i=r(),a=({topInset:r})=>{let a=t(),o=e(e=>e.update);return(0,i.jsx)(n,{d:a,update:o,layout:`phone`,topInset:r})};export{a as default};
